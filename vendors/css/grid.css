@@ -1,0 +1,164 @@
+/* Sections */
+.section {
+    clear: both;
+    padding: 0px;
+    margin: 0px;
+}
+
+
+/* Grouping  */
+.row {
+    zoom: 1;
+}
+
+.row::before,
+.row::after{
+    content: "";
+    display: table;
+}
+.row::after{
+    clear: both;
+}
+
+/* GRID Columns Setup */
+.col {
+    display: block;
+    float: left;
+    min-height: 1px;
+    margin: 1% 0 0 1.6%;
+}
+
+.col:first-child {
+    margin-left: 0;
+} /* All browser except IE6 and lower */
+
+/* Remove margin as all go full width at 480 Pixels */
+
+@media only screen and (max-width: 480px) {
+    .col {
+        margin: 0;
+    }
+}
+
+/* Grid of Two */
+
+.span-2-of-2 {
+    width: 100%;
+}
+.span-1-of-2 {
+    width: 49.2%;
+}
+
+/* Go full-width at 480 Pixels */
+
+@media only screen and (max-width: 480px) {
+    .span-2-of-2,
+    .span-1-of-2 {
+        width: 100%;
+    }
+}
+
+/* Grid of Three */
+
+.span-3-of-3 {
+    width: 100%;
+}
+.span-2-of-3 {
+    width: 66.13%;
+}
+.span-1-of-3 {
+    width: 32.26%;
+}
+
+/* Grid of Three - Go full-width at 480 Pixels */
+@media only screen and (max-width: 480px) {
+    .span-3-of-3,
+    .span-2-of-3,
+    .span-1-of-3 {
+        width: 100%;
+    }
+}
+
+/* Grid of Four */
+.span-4-of-4 {
+    width: 100%;
+}
+.span-3-of-4 {
+    width: 74.6%;
+}
+.span-2-of-4 {
+    width: 49.2%;
+}
+.span-1-of-4 {
+    width: 23.8%;
+}
+
+/* Grid of Four - Go full-width at 480 Pixels */
+@media only screen and (max-width: 480px) {
+    .span-4-of-4,
+    .span-3-of-4,
+    .span-2-of-4,
+    .span-1-of-4 {
+        width: 100%;
+    }
+}
+
+/* Grid of Five */
+.span-5-of-5 {
+    width: 100%;
+}
+.span-4-of-5 {
+    width: 79.36%;
+}
+.span-3-of-5 {
+    width: 58.72%;
+}
+.span-2-of-5 {
+    width: 38.08%;
+}
+.span-1-of-5 {
+    width: 17.44%;
+}
+
+/* Grid of Five - Go full-width at 480 Pixels */
+@media only screen and (max-width: 480px) {
+    .span-5-of-5,
+    .span-4-of-5,
+    .span-3-of-5,
+    .span-2-of-5,
+    .span-1-of-5 {
+        width: 100%;
+    }
+}
+
+/* Grid of Six */
+.span-6-of-6 {
+    width: 100%;
+}
+.span-5-of-6 {
+    width: 82.66%;
+}
+.span-4-of-6 {
+    width: 65.32%;
+}
+.span-3-of-6 {
+    width: 47.98%;
+}
+.span-2-of-6 {
+    width: 30.64%;
+}
+.span-1-of-6 {
+    width: 13.3%;
+}
+
+/* Grid of Six - Go full-width at 480 Pixels */
+@media only screen and (max-width: 480px) {
+    .span-6-of-6,
+    .span-5-of-6,
+    .span-4-of-6,
+    .span-3-of-6,
+    .span-2-of-6,
+    .span-1-of-6 {
+        width: 100%;
+    }
+}
